@@ -111,6 +111,23 @@ bounties: [
               local: "Station transit — the target is on the Dream.",
               localKcr: 0 } },
 
+  /* B-0304 YEAR OF THE RAT staged 2026-12-17 (Max): travelling casino that worked the Dream a season,
+     filed departure, never shipped out; sitting in dry dock; rats have been coming from it — the source of
+     the station's rats, haunted-house framing. Rides the Part B board
+     refresh push after B-0233 closes; do not post live before then.
+     Printed ground: Flysafe, black box, 10mcr claim, salvage rights,
+     failure liability in the fine print. Shu Di / Chaoting stay Warden-only. */
+  { id: "B-0304", target: "THE YEAR OF THE RAT (CASINO SHIP)", type: "RECOVERY — BLACK BOX", bl: 3,
+    reward: "Salvage rights to the vessel and contents, on delivery of the black box",
+    status: "OPEN",
+    client: "Flysafe Insurance (via RAC annex)",
+    fee: "1 Kcr license fee applies",
+    lastKnown: "Prospero's Dream — Dry Dock, long-stay berth",
+    terms: "The Year of the Rat is a travelling casino: she worked the Dream for a season, red paint and gold calligraphy, slot machines audible through the hull, and filed a departure a month ago. She never shipped out. No crew has been seen since, no berth fees have been paid, and Flysafe, who carries the hull policy, wants the ship's black box recovered before the claim settles. Payment is salvage rights: the vessel and everything in her, once the box is delivered. Station advisory: dock crews report vermin coming off the ship in numbers, and Vermin Patrol has logged the berth as a source. Fine print: a recovery team that fails to deliver assumes the policy liability. Read it before you sign.",
+    travel: { jumps: 0,
+              local: "Station transit — the ship is in dry dock on the Dream.",
+              localKcr: 0 } },
+
   { id: "B-0132", target: "[SEALED]", type: "[SEALED]", bl: 6,
     reward: "[SEALED]", status: "CLOSED",
     client: "[SEALED]", fee: "200kcr",
@@ -120,6 +137,6 @@ bounties: [
 ],
 
 /* ---------- news ticker (public feed only — encyclopedia, not newspaper) ---------- */
-ticker: "+++ RIM WIRE: CREDIT IRREGULARITIES REPORTED ON TWO RIM STATIONS — MAGISTRATES INVESTIGATING +++ TEAMSTER FREIGHTERS HELD BY STRATEMEYER SYNDICATE — YANDEE DECLINES RANSOM +++ G3 CONGLOMERATE POSTS RECORD QUARTERLY DIVIDEND +++ O2 TAX DUE: DEBTORS REMANDED TO DOPTOWN +++ ODC LEGENDS: LIFER WALKS OUT OF GREEN HELL, GUARDS BAFFLED +++ RAC ANNEX: LICENSED HUNTER AMARUQ BORGES (09 'MEMORIUS') RENEWED HIS TICKET — ASKING AFTER THE OPEN POSTINGS +++"
+ticker: "+++ RIM WIRE: CREDIT IRREGULARITIES REPORTED ON TWO RIM STATIONS — MAGISTRATES INVESTIGATING +++ TEAMSTER FREIGHTERS HELD BY SHARPE CO. — YANDEE DECLINES RANSOM +++ G3 CONGLOMERATE POSTS RECORD QUARTERLY DIVIDEND +++ O2 TAX DUE: DEBTORS REMANDED TO DOPTOWN +++ ODC LEGENDS: LIFER WALKS OUT OF GREEN HELL, GUARDS BAFFLED +++ RAC ANNEX: LICENSED HUNTER AMARUQ BORGES (09 'MEMORIUS') RENEWED HIS TICKET — ASKING AFTER THE OPEN POSTINGS +++"
 
 }; /* end BOARD_KEY — don't edit below this line */
